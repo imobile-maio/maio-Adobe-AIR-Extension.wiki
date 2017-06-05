@@ -1,26 +1,26 @@
 ## MaioExtension Class
 
 ### Methods
-- [getSdkVersion():String](#getsdkversion)
-- [setAdTestMode(isAdTestMode:Boolean):void](#setadtestmodebool-adtestmode)
-- [start(mediaId:String, listener:Object):void](#start-const-char-mediaid-maiolistener-listener-)
-- [canShow(zoneId:String = ""):Boolean](#canshow)
-- [show(zoneId:String = ""):void](#show)
-- [setListener(listener:Object):void](#setlistenermaiolistener-listener)
-- [removeListener():void](#removelistener)
+- [getSdkVersion():String](#getsdkversionstring)
+- [setAdTestMode(isAdTestMode:Boolean):void](#setadtestmodeisadtestmodebooleanvoid)
+- [start(mediaId:String, listener:Object):void](#startmediaidstring-listenerobjectvoid)
+- [canShow(zoneId:String = ""):Boolean](#canshowzoneidstring--boolean)
+- [show(zoneId:String = ""):void](#showzoneidstring--void)
+- [setListener(listener:Object):void](#setlistenerlistenerobjectvoid)
+- [removeListener():void](#removelistenervoid)
 
 ## Maio Listener Invokes
-[リスナー用オブジェクトについて](#)
+[リスナー用オブジェクトについて](#%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E7%94%A8%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 ### Invokes
-- [onInitialized()](#oninitialized)
-- [onChangedCanShow(zoneId:String, newValue:Boolean)](#onchangedcanshow-const-char-zoneid-const-bool-newvalue-)
-- [onStartAd(zoneId:String)](#onstartad-const-char-zoneid-)
-- [onFinishedAd(zoneId:String, playtime:int, skipped:Boolean, rewardParam:String)](#onfinishedad-const-char-zoneid-const-int-playtime-const-bool-skipped-const-char-rewardparam-)
-- [onClickedAd(zoneId:String)](#onclickedad-const-char-zoneid-)
-- [onClosedAd(zoneId:String)](#onclosedad-const-char-zoneid-)
-- [onFailed(zoneId:String, reason:String)](#onfailed-const-char-zoneid-const-failreason-reason-)
+- [onInitialized():void](#oninitializedvoid)
+- [onChangedCanShow(zoneId:String, newValue:Boolean):void](#onchangedcanshowzoneidstring-newvaluebooleanvoid)
+- [onStartAd(zoneId:String):void](#onstartadzoneidstringvoid)
+- [onFinishedAd(zoneId:String, playtime:int, skipped:Boolean, rewardParam:String):void](#onfinishedadzoneidstring-playtimeint-skippedboolean-rewardparamstringvoid)
+- [onClickedAd(zoneId:String):void](#onclickedadzoneidstringvoid)
+- [onCloseAd(zoneId:String):void](#oncloseadzoneidstringvoid)
+- [onFailed(zoneId:String, reason:String):void](#onfailedzoneidstring-reasonstringvoid)
 
-### [FailReason](#failreason-enum-1)
+### [FailReason](#failreason-1)
 
 ## MaioExtension Class
 
@@ -161,7 +161,7 @@ var listener:Object = {
 
 ### Invokes
 --
-#### onInitialized()
+#### onInitialized():void
 全てのゾーンの広告表示準備が完了した際に呼ばれます。
 
 ##### Declaration
