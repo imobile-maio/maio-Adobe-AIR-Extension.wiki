@@ -12,16 +12,17 @@
 
 1.2.1 Sample.flaを保存した場所に（/MaioSample）に MaioExtension.ane をコピーします。
 
-1.1.4 プロパティパネルの「パブリッシュ」＞「スクリプト」の設定ボタンをクリックします。
+1.2.2 プロパティパネルの「パブリッシュ」＞「スクリプト」の設定ボタンをクリックします。
 ![](https://github.com/imobile-maio/maio-Adobe-AIR-Extension/blob/wiki/air_005.png)
 
-1.1.5 「ライブラリパス」のタブを開き、「ネイティブ拡張（ANE）ファイルを参照」をクリックして先程コピーした MaioExtension.ane を追加します。
+1.2.3 「ライブラリパス」のタブを開き、「ネイティブ拡張（ANE）ファイルを参照」をクリックして先程コピーした MaioExtension.ane を追加します。
 ![](https://github.com/imobile-maio/maio-Adobe-AIR-Extension/blob/wiki/air_004.png)
 
-1.1.6 OKを押し、Extensionの追加を終了します。
+1.2.4 OKを押し、Extensionの追加を終了します。
 
 ※ Androidでビルドする場合、以下の追加設定を行う必要があります。
-[wiki/Setup-for-Android](https://github.com/imobile-maio/maio-Adobe-AIR-Extension/wiki/Setup-for-Android)
+
+* [wiki/Setup-for-Android](https://github.com/imobile-maio/maio-Adobe-AIR-Extension/wiki/Setup-for-Android)
 
 ## 2. 広告の表示方法
 
@@ -103,7 +104,8 @@ var listener:Object = {
     {
         // 広告が閉じられた際に呼び出される処理
     },
-    "onFailed": function(zoneId:String, reason:String) {
+    "onFailed": function(zoneId:String, reason:String)
+    {
         // 広告の表示に失敗した際に呼び出されます。
     }
 };
