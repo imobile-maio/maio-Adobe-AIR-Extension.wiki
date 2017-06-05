@@ -21,7 +21,7 @@
 1.1.6 OKを押し、Extensionの追加を終了します。
 
 ※ Androidでビルドする場合、以下の追加設定を行う必要があります。
-[wiki/Setup-for-Android]()
+[wiki/Setup-for-Android](https://github.com/imobile-maio/maio-Adobe-AIR-Extension/wiki/Setup-for-Android)
 
 ## 2. 広告の表示方法
 
@@ -48,25 +48,25 @@ MaioExtension.setAdTestMode(true);
 // MAIO_MEDIA_ID は、Maio管理画面より割り当てられたメディアIDに差し替えてください。
 MaioExtension.start("MAIO_MEDIA_ID",
 {
-	// 広告表示完了時に呼び出すイベントを定義します。
-	// これによって、Extension からのイベント通知を取得することが可能になります。
-	// 本メソッドは、ユーザが動画を見終わった直後に呼び出されます。  
-	// "skipped" が "false" であれば最後まで動画が再生された事を示しますので、  
-	// その際にユーザに報酬を付与する事が可能になります。 
-	"onFinishedAd" : function(zoneId:String, playtime:int, skipped:Boolean, rewardParam:String)
-	{
-		// ..
-	}
+    // 広告表示完了時に呼び出すイベントを定義します。
+    // これによって、Extension からのイベント通知を取得することが可能になります。
+    // 本メソッドは、ユーザが動画を見終わった直後に呼び出されます。  
+    // "skipped" が "false" であれば最後まで動画が再生された事を示しますので、  
+    // その際にユーザに報酬を付与する事が可能になります。 
+    "onFinishedAd" : function(zoneId:String, playtime:int, skipped:Boolean, rewardParam:String)
+    {
+        // ..
+    }
 });
 
 // 広告を表示する際にこのメソッドを呼び出します。
 function onOpenAd()
 {
     // canShowがtrueの場合に、動画広告を表示します。
-	if(MaioExtension.canShow())
-	{
-		MaioExtension.show();
-	}
+    if(MaioExtension.canShow())
+    {
+        MaioExtension.show();
+    }
 }
 
 ```
@@ -79,32 +79,32 @@ Extension に各イベントのメソッドを持ったオブジェクトを渡�
 サンプルコード
 ```as3
 var listener:Object = {
-	"onInitialized" : function()
+    "onInitialized" : function()
     {
-		// 広告表示準備完了時の処理
-	},
-	"onChangedCanShow" : function(mediaId:String, newValue:Boolean)
+        // 広告表示準備完了時の処理
+    },
+    "onChangedCanShow" : function(mediaId:String, newValue:Boolean)
     {
-		// 変更時の処理
-	},
-	"onStartAd": function(zoneId:String)
-	{
-		// 再生直前に呼ばれる処理
-	},
-	"onFinishedAd": function(zoneId:String, playtime:int, skipped:Boolean, rewardParam:String)
-	{
-		// 再生終了時に呼ばれる処理
-	},
-	"onClickedAd": function(zoneId:String)
-	{
-		// 広告がクリックされた際に呼び出される処理
-	},
+        // 変更時の処理
+    },
+    "onStartAd": function(zoneId:String)
+    {
+        // 再生直前に呼ばれる処理
+    },
+    "onFinishedAd": function(zoneId:String, playtime:int, skipped:Boolean, rewardParam:String)
+    {
+        // 再生終了時に呼ばれる処理
+    },
+    "onClickedAd": function(zoneId:String)
+    {
+        // 広告がクリックされた際に呼び出される処理
+    },
     "onCloseAd" : function(zoneId:String)
     {
         // 広告が閉じられた際に呼び出される処理
     },
-	"onFailed" : function(zoneId:String, reason:String) {
-		// 広告の表示に失敗した際に呼び出されます。
-	}
+    "onFailed" : function(zoneId:String, reason:String) {
+        // 広告の表示に失敗した際に呼び出されます。
+    }
 };
 ```
