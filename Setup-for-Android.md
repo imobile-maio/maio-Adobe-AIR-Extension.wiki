@@ -13,6 +13,7 @@ https://github.com/mesmotronic/air-ane-googleplayservices
 #### 1.2 MaioExtension を設定する
 
 1.1 「プロパティ」＞「パブリッシュ」＞「ターゲット」を「AIR for Android」に設定し、設定ボタンをクリックします。
+![](https://github.com/imobile-maio/maio-Adobe-AIR-Extension/blob/wiki/air_006.png)
 
 1.2 権限タブを開き、以下の権限をチェックした後、「アプリケーション記述ファイルへの...」のチェックを入れます。
 
