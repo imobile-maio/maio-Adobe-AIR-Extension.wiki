@@ -79,11 +79,11 @@ Extension に各イベントのメソッドを持ったオブジェクトを渡�
 サンプルコード
 ```as3
 var listener:Object = {
-    "onInitialized" : function()
+    "onInitialized": function()
     {
         // 広告表示準備完了時の処理
     },
-    "onChangedCanShow" : function(mediaId:String, newValue:Boolean)
+    "onChangedCanShow": function(mediaId:String, newValue:Boolean)
     {
         // 変更時の処理
     },
@@ -99,11 +99,11 @@ var listener:Object = {
     {
         // 広告がクリックされた際に呼び出される処理
     },
-    "onCloseAd" : function(zoneId:String)
+    "onCloseAd": function(zoneId:String)
     {
         // 広告が閉じられた際に呼び出される処理
     },
-    "onFailed" : function(zoneId:String, reason:String) {
+    "onFailed": function(zoneId:String, reason:String) {
         // 広告の表示に失敗した際に呼び出されます。
     }
 };
