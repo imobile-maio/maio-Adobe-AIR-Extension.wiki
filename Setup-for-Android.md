@@ -33,18 +33,16 @@ https://github.com/mesmotronic/air-ane-googleplayservices
         <![CDATA[
             <manifest>
                 <application>
-                    <activity
-                        android:name="jp.maio.sdk.android.AdFullscreenActivity" 
-                        android:label="maiosdk" 
-                        android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" 
-                        android:hardwareAccelerated="true" 
-                        android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
-                        <intent-filter>
-                            <data android:scheme="jp.maio.sdk.android"/>
-                            <action android:name="android.intent.action.VIEW" />
-                            <category android:name="android.intent.category.DEFAULT" />
-                            <category android:name="android.intent.category.BROWSABLE" />
-                        </intent-filter>
+                    <activity  
+                            android:name="jp.maio.sdk.android.AdFullscreenActivity"  
+                            android:configChanges="orientation|screenLayout|screenSize"  
+                            android:hardwareAccelerated="true"  
+                            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >  
+                    </activity>
+                    <activity            
+                            android:name="jp.maio.sdk.android.HtmlBasedAdActivity"            
+                            android:configChanges="keyboardHidden|orientation|screenSize"            
+                            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
                     </activity>
                     <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
                 </application>
