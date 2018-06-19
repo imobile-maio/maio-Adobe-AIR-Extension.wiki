@@ -39,11 +39,6 @@ https://github.com/mesmotronic/air-ane-googleplayservices
                             android:hardwareAccelerated="true"  
                             android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >  
                     </activity>
-                    <activity            
-                            android:name="jp.maio.sdk.android.HtmlBasedAdActivity"            
-                            android:configChanges="keyboardHidden|orientation|screenSize"            
-                            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
-                    </activity>
                     <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
                 </application>
                 <uses-permission android:name="android.permission.INTERNET"/>
